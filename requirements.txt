@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-dotenv
+PyJWT
+Faker
+python-jose[cryptography]
+python-multipart
